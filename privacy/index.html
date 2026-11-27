@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Política de privacidad de HorarioCC</title>
+<style>
+  :root {
+    --text: #1c1c1e;
+    --muted: #4a4a4f;
+    --background: #ffffff;
+    --surface: #f2f2f7;
+    --line: #d1d1d6;
+    --link: #0a5bc4;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --text: #f2f2f7;
+      --muted: #c7c7cc;
+      --background: #000000;
+      --surface: #1c1c1e;
+      --line: #3a3a3c;
+      --link: #6cb4ff;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--background);
+    color: var(--text);
+    font: 1.0625rem/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  header, main, footer { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem; }
+  header { padding-top: 2.5rem; }
+  h1 { font-size: 1.9rem; line-height: 1.25; margin: 0 0 0.5rem; }
+  h2 { font-size: 1.3rem; line-height: 1.3; margin: 2.25rem 0 0.5rem; }
+  p, ul { margin: 0 0 1rem; }
+  li { margin-bottom: 0.4rem; }
+  a { color: var(--link); }
+  .updated { color: var(--muted); margin-bottom: 1.5rem; }
+  .summary { background: var(--surface); border: 1px solid var(--line); border-radius: 0.75rem; padding: 1rem 1.25rem; }
+  .summary ul { margin-bottom: 0; }
+  nav { border-top: 1px solid var(--line); margin-top: 2.5rem; padding: 1.25rem 0 2.5rem; }
+  nav ul { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Política de privacidad de HorarioCC</h1>
+  <p class="updated">Última actualización: <time datetime="2026-11-26">26 de noviembre de 2026</time></p>
+</header>
+<main>
+  <section class="summary" aria-labelledby="resumen">
+    <h2 id="resumen">En resumen</h2>
+    <ul>
+      <li>Mientras usas HorarioCC, la app no envía al desarrollador ningún dato personal, y el desarrollador no recoge ni trata ninguno. Solo si le escribes por correo para pedir ayuda recibe lo que tú envíes, como se explica en <a href="#soporte">«Si escribes para pedir ayuda»</a>.</li>
+      <li>Tu horario, tus tareas y tus exámenes se guardan en tu iPad y, si usas iCloud, en tu propia cuenta de iCloud, según las condiciones de Apple.</li>
+      <li>HorarioCC no tiene registro ni cuenta propia, no muestra anuncios, no rastrea, no usa analítica ni componentes de terceros y no tiene servidor propio.</li>
+      <li>Solo salen del iPad y de tu iCloud los archivos que compartas tú.</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="responsable">
+    <h2 id="responsable">Quién publica HorarioCC</h2>
+    <p>HorarioCC es una app gratuita para iPad que desarrolla y publica Carlos Carpio García. Se distribuye de forma privada a un centro educativo a través de Apple School Manager, y el centro la instala en los iPad de sus alumnos.</p>
+    <p>Para cualquier pregunta sobre esta política o sobre tus datos, escribe a <a href="mailto:horarios@carpio.cc">horarios@carpio.cc</a>. Lo que envíes se trata como se explica en <a href="#soporte">«Si escribes para pedir ayuda»</a>.</p>
+  </section>
+
+  <section aria-labelledby="datos">
+    <h2 id="datos">Qué guarda la app y dónde</h2>
+    <p>HorarioCC guarda lo que escribes en ella: tus franjas horarias, asignaturas, clases con su aula y sus notas, los textos de las franjas, tus tareas y exámenes con su fecha, hora, notas y recordatorio, y la zona horaria que elijas. No pide tu nombre, tu correo, tu fecha de nacimiento ni ningún otro dato para funcionar, y no usa tu ubicación, la cámara, el micrófono, tus fotos ni tus contactos.</p>
+    <p>Todo eso se guarda en tu iPad. Si en el iPad hay una cuenta de iCloud, también se guarda en tu cuenta de iCloud, como se explica a continuación. HorarioCC no lo envía a ningún otro sitio.</p>
+  </section>
+
+  <section aria-labelledby="icloud">
+    <h2 id="icloud">iCloud</h2>
+    <p>Si tienes una cuenta de iCloud en el iPad, HorarioCC sincroniza tus datos con la base de datos privada de iCloud (CloudKit) de tu cuenta, para que los veas en tus iPads que usan la misma cuenta de Apple. Esa base de datos es tuya: el desarrollador no puede leerla ni acceder a ella. Apple la guarda y la protege según sus propias condiciones y su <a href="https://www.apple.com/es/legal/privacy/">política de privacidad</a>.</p>
+    <p>iCloud es opcional. Sin cuenta de iCloud, o sin conexión, HorarioCC funciona igual y guarda tus datos solo en el iPad. Si tu cuenta de Apple la gestiona el centro educativo, se aplican además las condiciones de Apple School Manager que acepta el centro.</p>
+    <p>Para que los datos de cada cuenta de iCloud no se mezclen, HorarioCC guarda en el iPad un resumen (un <i>hash</i>) de los identificadores que iCloud da a tu cuenta en esta app, nunca los identificadores mismos. Ese resumen no sale del iPad.</p>
+    <p>Para avisar al iPad de que hay cambios en iCloud, Apple puede enviarle notificaciones silenciosas, que no muestran nada en pantalla. Las envía el servicio iCloud de Apple, no el desarrollador.</p>
+  </section>
+
+  <section aria-labelledby="notificaciones">
+    <h2 id="notificaciones">Notificaciones</h2>
+    <p>Los recordatorios de tus tareas y exámenes son notificaciones locales: las programa el propio iPad y no pasan por ningún servidor. HorarioCC te pide permiso para mostrarlas la primera vez que pones un recordatorio, y puedes cambiarlo cuando quieras en los ajustes del iPad. Cada aviso muestra el título, la asignatura y si es una tarea o un examen; lo que se ve con el iPad bloqueado depende del ajuste «Mostrar previsualizaciones» del iPad.</p>
+  </section>
+
+  <section aria-labelledby="archivos">
+    <h2 id="archivos">Archivos que compartes</h2>
+    <p>En Ajustes, «Compartir horario» crea un archivo con tus franjas, asignaturas, clases y textos, sin tareas, exámenes ni ajustes, y «Copia de seguridad» crea un archivo con todos tus datos. HorarioCC solo crea estos archivos cuando tú lo pides, y van solo adonde tú los envíes: por AirDrop, a Archivos o a otra app. A partir de ahí se aplican las condiciones de ese destino.</p>
+    <p>Los archivos no están cifrados: quien reciba uno puede leer lo que contiene. Compártelos solo con quien quieras. HorarioCC solo lee un archivo cuando tú lo abres para importarlo.</p>
+  </section>
+
+  <section aria-labelledby="copias">
+    <h2 id="copias">Copias de seguridad automáticas</h2>
+    <p>Cada día que cambias algo, y antes de importar un archivo, de cambiar de cuenta de iCloud o de descartar una versión en «Conflictos», HorarioCC guarda una copia automática de tus datos en el propio iPad. Conserva las siete últimas de cada cuenta y no las envía a ningún sitio.</p>
+    <p>Las copias están en la app Archivos, en «En mi iPad», «HorarioCC», «Copias de seguridad», así que puede verlas quien use el iPad, y también al conectar el iPad a un ordenador para compartir archivos. Se eliminan al eliminar la app.</p>
+  </section>
+
+  <section aria-labelledby="apple">
+    <h2 id="apple">Datos que trata Apple</h2>
+    <p>Apple trata algunos datos por su cuenta, según su política de privacidad: tu cuenta de iCloud, la distribución e instalación de la app a través de Apple School Manager y, si en el iPad está activado compartir los análisis con los desarrolladores de apps, informes de fallos y estadísticas de uso que Apple recoge y puede facilitar al desarrollador. Eso lo decide un ajuste del iPad, no HorarioCC, y HorarioCC no añade ningún dato tuyo a esos informes.</p>
+    <p>Las copias de seguridad del propio iPad, en iCloud o en un ordenador, pueden incluir los datos de HorarioCC, como los de cualquier otra app.</p>
+  </section>
+
+  <section aria-labelledby="soporte">
+    <h2 id="soporte">Si escribes para pedir ayuda</h2>
+    <p>La app no envía nada al desarrollador. El único caso en que el desarrollador recibe datos personales es cuando un alumno, una familia o el centro le escribe por correo electrónico a <a href="mailto:horarios@carpio.cc">horarios@carpio.cc</a>, desde su propia app de correo, para pedir ayuda o hacer una sugerencia.</p>
+    <ul>
+      <li><strong>Qué datos.</strong> Tu dirección de correo y lo que incluyas en el mensaje, por ejemplo la descripción del problema, el modelo de iPad y las versiones de iPadOS y de HorarioCC.</li>
+      <li><strong>Para qué.</strong> Solo para responder a tu consulta y resolverla. No se usan para nada más, ni para publicidad, y no se combinan con ningún otro dato.</li>
+      <li><strong>Base jurídica.</strong> Tu consentimiento, al escribir, y el interés legítimo en atender tu consulta (artículo 6.1, letras a y f, del Reglamento General de Protección de Datos).</li>
+      <li><strong>Quién los recibe.</strong> Solo el desarrollador. El mensaje pasa por el proveedor de correo electrónico del desarrollador, que lo guarda por cuenta de este según sus condiciones. No se ceden a nadie más.</li>
+      <li><strong>Cuánto tiempo.</strong> Solo mientras haga falta para atender la consulta. Cuando está resuelta, el desarrollador borra el mensaje y su respuesta como máximo seis meses después.</li>
+      <li><strong>Tus derechos.</strong> Puedes pedir en esa misma dirección acceder a esos mensajes, rectificarlos o suprimirlos, y también oponerte a su tratamiento o pedir que se limite. Si crees que no se respetan tus derechos, puedes reclamar ante la <a href="https://www.aepd.es/">Agencia Española de Protección de Datos</a>.</li>
+    </ul>
+    <p>No envíes más datos personales de los necesarios: no hace falta tu nombre completo, ni tus tareas, ni una copia de seguridad. Si eres menor de edad, pide ayuda a través de tu profesor o del centro, que pueden escribir por ti.</p>
+  </section>
+
+  <section aria-labelledby="menores">
+    <h2 id="menores">Alumnos menores de edad</h2>
+    <p>Muchos de quienes usan HorarioCC son alumnos menores de edad. Por eso la app no pide datos personales, no tiene registro, no muestra anuncios, no rastrea y no permite hablar con otras personas. Como la app no envía al desarrollador ningún dato personal, no hace falta el consentimiento de las familias para usarla. Si un alumno menor de edad necesita ayuda, es mejor que la pida a través de su profesor o del centro.</p>
+    <p>El centro educativo administra los iPad con su sistema de gestión de dispositivos: puede instalar, actualizar o retirar HorarioCC, pero la app no le envía tus datos. Las familias pueden preguntar al centro cómo gestiona los iPad.</p>
+  </section>
+
+  <section aria-labelledby="derechos">
+    <h2 id="derechos">Tus derechos</h2>
+    <p>El Reglamento General de Protección de Datos te da derecho a acceder a tus datos, rectificarlos, suprimirlos y llevártelos. Como la app no envía al desarrollador ningún dato tuyo, sobre lo que guardas en ella los ejerces directamente en la app: puedes ver y cambiar todo lo que guardas, eliminarlo como se explica a continuación y llevártelo con «Copia de seguridad». Sobre los correos que hayas enviado al desarrollador, los ejerces como se explica en <a href="#soporte">«Si escribes para pedir ayuda»</a>. Para los datos que Apple guarda en tu cuenta, Apple ofrece <a href="https://privacy.apple.com/">privacy.apple.com</a>.</p>
+    <p>Si crees que no se respetan tus derechos, puedes reclamar ante la <a href="https://www.aepd.es/">Agencia Española de Protección de Datos</a>.</p>
+  </section>
+
+  <section aria-labelledby="eliminar">
+    <h2 id="eliminar">Cómo eliminar tus datos</h2>
+    <ul>
+      <li><strong>Desde la app.</strong> Puedes eliminar cualquier franja, asignatura, clase, texto, tarea o examen. Con iCloud, la eliminación llega también a tu iCloud y a tus otros iPads. Para que lo eliminado no reaparezca desde otro iPad o desde una copia antigua, HorarioCC guarda durante un tiempo una marca sin contenido: qué se eliminó y cuándo. Las versiones ocultas de «Conflictos» se eliminan con «Descartar».</li>
+      <li><strong>Eliminando la app.</strong> Al eliminar HorarioCC del iPad se borra todo lo que guarda en él, copias de seguridad automáticas incluidas. Lo que haya en tu iCloud se queda allí.</li>
+      <li><strong>En iCloud.</strong> En los ajustes del iPad, toca tu nombre, luego iCloud y la gestión del almacenamiento; si HorarioCC aparece en la lista, puedes eliminar sus datos de iCloud. Los nombres de estas opciones pueden cambiar según la versión de iPadOS, y si tu cuenta la gestiona el centro, puede que la opción esté limitada.</li>
+      <li><strong>Datos de otras cuentas.</strong> Si en el iPad se usó otra cuenta de iCloud, sus datos se quedan ocultos en el iPad. En Ajustes, «Datos de otras cuentas» los elimina de este iPad, con sus copias de seguridad automáticas. No borra nada de iCloud.</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="paginas">
+    <h2 id="paginas">Estas páginas</h2>
+    <p>Esta página y la de ayuda se publican en GitHub Pages. No usan cookies, scripts ni herramientas de seguimiento. GitHub puede registrar la dirección IP de quien las visita, por motivos de seguridad y según su propia declaración de privacidad.</p>
+  </section>
+
+  <section aria-labelledby="cambios">
+    <h2 id="cambios">Cambios en esta política</h2>
+    <p>Si esta política cambia, la nueva versión se publicará en esta misma página con su fecha de actualización. Si un cambio afecta a cómo se tratan tus datos, se dirá también en las notas de la versión de la app que lo traiga.</p>
+  </section>
+
+  <section aria-labelledby="contacto">
+    <h2 id="contacto">Contacto</h2>
+    <p>Carlos Carpio García, <a href="mailto:horarios@carpio.cc">horarios@carpio.cc</a>. Lo que envíes se trata como se explica en <a href="#soporte">«Si escribes para pedir ayuda»</a>.</p>
+  </section>
+</main>
+<footer>
+  <nav aria-label="Páginas de HorarioCC">
+    <ul>
+      <li><a href="../support/">Ayuda de HorarioCC</a></li>
+      <li><a href="../privacy/" aria-current="page">Política de privacidad</a></li>
+    </ul>
+  </nav>
+</footer>
+</body>
+</html>
