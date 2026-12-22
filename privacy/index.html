@@ -49,7 +49,7 @@
 <body>
 <header>
   <h1>Política de privacidad de HorarioCC</h1>
-  <p class="updated">Última actualización: <time datetime="2026-12-11">11 de diciembre de 2026</time></p>
+  <p class="updated">Última actualización: <time datetime="2026-12-17">17 de diciembre de 2026</time></p>
 </header>
 <main>
   <section class="summary" aria-labelledby="resumen">
@@ -58,7 +58,7 @@
       <li>Mientras usas HorarioCC, la app no envía al desarrollador ningún dato personal, y el desarrollador no recoge ni trata ninguno. Solo si le escribes por correo para pedir ayuda recibe lo que tú envíes, como se explica en <a href="#soporte">«Si escribes para pedir ayuda»</a>.</li>
       <li>Tu horario, tus tareas y tus exámenes se guardan en tu iPad o tu iPhone y, si usas iCloud, en tu propia cuenta de iCloud, según las condiciones de Apple.</li>
       <li>HorarioCC no tiene registro ni cuenta propia, no muestra anuncios, no rastrea, no usa analítica ni componentes de terceros y no tiene servidor propio.</li>
-      <li>Solo salen de tus dispositivos y de tu iCloud los archivos que compartas tú.</li>
+      <li>Solo salen de tus dispositivos y de tu iCloud los archivos que compartas tú y lo que publiques en una agenda publicada para quien se suscriba, como se explica en <a href="#agendas-publicadas">«Agendas publicadas»</a>.</li>
     </ul>
   </section>
 
@@ -71,7 +71,7 @@
   <section aria-labelledby="datos">
     <h2 id="datos">Qué guarda la app y dónde</h2>
     <p>HorarioCC guarda lo que escribes en ella: tus franjas horarias, asignaturas, clases con su aula y sus notas, los textos de las franjas, tus tareas y exámenes con su fecha, hora, notas y recordatorio, y la zona horaria que elijas. No pide tu nombre, tu correo, tu fecha de nacimiento ni ningún otro dato para funcionar, y no usa tu ubicación, la cámara, el micrófono ni tus contactos. De tus fotos solo ve la imagen que tú eliges para una clase, como se explica en <a href="#imagenes">«Imágenes de las clases»</a>.</p>
-    <p>Todo eso se guarda en el dispositivo donde usas HorarioCC, tu iPad o tu iPhone. Si en él hay una cuenta de iCloud, también se guarda en tu cuenta de iCloud, como se explica a continuación. HorarioCC no lo envía a ningún otro sitio, salvo la copia que el iPhone envía a tu propio Apple Watch, si lo tienes, como se explica en <a href="#apple-watch">«Apple Watch»</a>.</p>
+    <p>Todo eso se guarda en el dispositivo donde usas HorarioCC, tu iPad o tu iPhone. Si en él hay una cuenta de iCloud, también se guarda en tu cuenta de iCloud, como se explica a continuación. HorarioCC no lo envía a ningún otro sitio, salvo la copia que el iPhone envía a tu propio Apple Watch, si lo tienes, como se explica en <a href="#apple-watch">«Apple Watch»</a>, y las tareas y exámenes que tú publiques en una agenda publicada, como se explica en <a href="#agendas-publicadas">«Agendas publicadas»</a>.</p>
   </section>
 
   <section aria-labelledby="imagenes">
@@ -108,6 +108,20 @@
     <h2 id="archivos">Archivos que compartes</h2>
     <p>En Ajustes, «Compartir horario» crea un archivo con tus franjas, asignaturas, clases y textos, sin tareas, exámenes ni ajustes, y «Copia de seguridad» crea un archivo con todos tus datos. En la Agenda, «Compartir…» crea un archivo con las tareas y exámenes que elijas: su título, tipo, asignatura, fecha y hora y, si quieres, sus notas, pero nunca sus recordatorios ni si están completadas. HorarioCC solo crea estos archivos cuando tú lo pides, y van solo adonde tú los envíes: por AirDrop, a Archivos o a otra app. A partir de ahí se aplican las condiciones de ese destino.</p>
     <p>Los archivos no están cifrados: quien reciba uno puede leer lo que contiene. Compártelos solo con quien quieras. HorarioCC solo lee un archivo cuando tú lo abres para importarlo.</p>
+  </section>
+
+  <section aria-labelledby="agendas-publicadas">
+    <h2 id="agendas-publicadas">Agendas publicadas</h2>
+    <p>En Ajustes, «Agendas publicadas» te permite crear una agenda y publicar en ella las tareas y exámenes que elijas, desde la Agenda, para que otras personas se suscriban y las vean. Quien se suscribe recibe las novedades y decide, una por una, si las añade a su propia agenda; nunca puede cambiar lo que publicas ni enviarte nada.</p>
+    <ul>
+      <li><strong>Dónde se guarda.</strong> Una agenda publicada se guarda en tu cuenta de iCloud, en una zona compartida de tu base de datos privada (CloudKit), y solo pueden leerla las personas que se suscriben a ella. Pasa por los servidores de iCloud de Apple, no por el desarrollador, que no puede leerla ni acceder a ella.</li>
+      <li><strong>Qué reciben los suscriptores.</strong> De cada tarea o examen que publicas: su título, su tipo, el nombre y el color de su asignatura, su fecha y su hora y, si la agenda incluye las notas, sus notas. Nunca si está completada, sus recordatorios, las imágenes de las clases ni ningún otro dato tuyo. Si cambias algo de lo que publicaste, el cambio les llega también.</li>
+      <li><strong>Qué muestra una invitación.</strong> El nombre de la agenda y tu nombre tal como lo da iCloud. En «Suscriptores» ves los nombres de quienes se han suscrito, como los muestra iCloud; según iCloud, los suscriptores también podrían ver esa lista, aunque HorarioCC no se la muestra.</li>
+      <li><strong>Quién puede suscribirse.</strong> Al crear una agenda, solo pueden suscribirse las personas que invites con «Invitar…». Si activas «Cualquiera con el enlace», podrá suscribirse y ver la agenda cualquiera a quien le llegue su enlace o su código QR, aunque no lo hayas invitado: también con los enlaces que ya hayas enviado y con los que otros reenvíen, copien o fotografíen, y vería lo mismo que muestra una invitación. Mientras esté activado, no puedes quitar a ningún suscriptor por separado.</li>
+      <li><strong>El código QR.</strong> HorarioCC lo dibuja en el propio dispositivo a partir del enlace de la agenda y no lo envía a ningún sitio. Su imagen solo va adonde tú la envíes o la guardes con «Compartir imagen…», y quien la vea puede suscribirse mientras el enlace esté activado.</li>
+      <li><strong>Cómo termina.</strong> Quien se suscribió deja de recibir la agenda al darse de baja con «Darse de baja», cuando lo quitas en «Suscriptores» o cuando eliminas la agenda con «Eliminar agenda publicada»; lo que ya añadió a su propia agenda se queda en ella. Al desactivar «Cualquiera con el enlace», nadie más puede suscribirse con el enlace ni con el código QR, y quien se suscribió con ellos deja de recibir la agenda.</li>
+      <li><strong>Si te suscribes tú.</strong> Las agendas a las que te suscribes se guardan en tu dispositivo y se leen de la zona compartida de quien las publica en iCloud. Los avisos de sus novedades son notificaciones locales, como los recordatorios, y nada llega a tu Agenda sin que tú lo decidas.</li>
+    </ul>
   </section>
 
   <section aria-labelledby="copias">
@@ -154,6 +168,7 @@
       <li><strong>Desde la app.</strong> Puedes eliminar cualquier franja, asignatura, clase, texto, tarea o examen. Con iCloud, la eliminación llega también a tu iCloud y a tus otros dispositivos. Para que lo eliminado no reaparezca desde otro dispositivo o desde una copia antigua, HorarioCC guarda durante un tiempo una marca sin contenido: qué se eliminó y cuándo. Las versiones ocultas de «Conflictos» se eliminan con «Descartar».</li>
       <li><strong>Eliminando la app.</strong> Al eliminar HorarioCC del iPad o del iPhone se borra todo lo que guarda en él, copias de seguridad automáticas y la copia de los widgets incluidas. Lo que haya en tu iCloud se queda allí.</li>
       <li><strong>En iCloud.</strong> En los ajustes del dispositivo, toca tu nombre, luego iCloud y la gestión del almacenamiento; si HorarioCC aparece en la lista, puedes eliminar sus datos de iCloud. Los nombres de estas opciones pueden cambiar según la versión de iPadOS o iOS, y si tu cuenta la gestiona el centro, puede que la opción esté limitada.</li>
+      <li><strong>Agendas publicadas.</strong> «Dejar de publicar» quita una tarea o un examen de una agenda publicada, y «Eliminar agenda publicada» la elimina de tu iCloud y de los dispositivos de quienes se suscribieron; lo que ellos ya añadieron a su propia agenda se queda en ella. Al eliminar una tarea o un examen, con «Borrar todos los datos» o con «Eliminar horario», HorarioCC deja de publicar lo que eliminas, salvo una copia publicada después de eliminarlo o de la que no consta cuándo se publicó (por ejemplo, si se volvió a publicar desde otro dispositivo): esa copia puede seguir publicada. Para comprobarlo, abre cada agenda en Ajustes, «Agendas publicadas», que muestra todo lo que publica, y quita lo que quieras con «Dejar de publicar».</li>
       <li><strong>Datos de otras cuentas.</strong> Si en el dispositivo se usó otra cuenta de iCloud, sus datos se quedan ocultos en él. En Ajustes, «Datos de otras cuentas» los elimina de este dispositivo, con sus copias de seguridad automáticas. No borra nada de iCloud.</li>
     </ul>
   </section>
